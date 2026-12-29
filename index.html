@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="preload" as="image" href="/textures/paper-texture.webp" type="image/webp" fetchpriority="high" crossorigin="anonymous">
+  <link rel="icon" type="image/png" href="/favico.png" />
+  <link rel="apple-touch-icon" href="/favico.png" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#fafafa" />
+
+  <!-- SEO Meta Tags -->
+  <title>Kavya Kurmala | 3D Sketchbook Portfolio</title>
+  <meta name="description"
+    content="Interactive hand-drawn 3D portfolio of Kavya Kurmala, computer science graduate who completed a 6-month internship at Zoho." />
+  <meta name="author" content="Kavya Kurmala" />
+  <meta name="keywords"
+    content="Kavya Kurmala, portfolio, Java, Python, Spring Boot, React" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph (Facebook, LinkedIn, Discord) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Kavya Kurmala | 3D Sketchbook Portfolio" />
+  <meta property="og:description"
+    content="Walk through a hand-drawn 3D corridor to explore Kavya's projects, certifications and skills." />
+  <meta property="og:site_name" content="Kavya Kurmala | 3D Sketchbook Portfolio" />
+  <meta property="og:image" content="/og-image.webp" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="en_US" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Kavya Kurmala | 3D Sketchbook Portfolio" />
+  <meta name="twitter:description"
+    content="Walk through a hand-drawn 3D corridor to explore Kavya's projects, certifications and skills." />
+  <meta name="twitter:image" content="/og-image.webp" />
+
+  <!-- Google Fonts: Hand-drawn + Primary -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=Gloria+Hallelujah&family=Inter:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Preload bazowych tekstur używanych w preloaderze -->
+
+  <style>
+    /* Absolute SEO text hiding - completely accessible to Googlebot, invisible to users */
+    .sr-only-seo {
+      position: absolute !important;
+      width: 1px !important;
+      height: 1px !important;
+      padding: 0 !important;
+      margin: -1px !important;
+      overflow: hidden !important;
+      clip: rect(0, 0, 0, 0) !important;
+      white-space: nowrap !important;
+      border: 0 !important;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- SEO Fallback for WebGL SPAs (2026 Crawl Optimization) -->
+  <div id="seo-content" class="sr-only-seo">
+    <header><h1>Kavya Kurmala | Software Developer Portfolio</h1></header>
+    <main>
+      <article><h2>About Kavya</h2>
+        <p>Computer Science and Engineering graduate, St. Ann's College of Engineering and Technology (2022-2026, CGPA 9.03). Completed a 6-month internship as an IT Trainee at Zoho Technologies Pvt. Ltd.</p>
+        <p>Skills: Java, Python, OOP, Data Structures and Algorithms, Spring Boot, React JS, SQL, HTML, CSS, JavaScript, Node JS.</p></article>
+      <article><h2>Projects and publication</h2>
+        <p>Real-time pothole detection with CNN deep learning. IoT-based baby monitoring system, published in the International Journal of HRM and Organizational Behavior. <a href="https://ijerst.org/index.php/ijerst/article/view/3375">Real-Time Pothole Detection in Video Streams Using AI-Driven Deep Learning Techniques</a>, published in IJERST. FarmSetu farmer-to-buyer marketplace. <a href="https://smartbus-dsnd.onrender.com">SmartBus</a>, a live bus-tracking web and Android app.</p></article>
+      <article><h2>Certifications</h2><p>TCS-NQT (82%), NPTEL Introduction to IoT (Silver), Oracle Cloud Infrastructure 2025 Generative AI Professional.</p></article>
+      <article><h2>Contact</h2><p><a href="mailto:kurmalakavya123@gmail.com">kurmalakavya123@gmail.com</a> · <a href="https://linkedin.com/in/kavya-kurmala">LinkedIn</a> · <a href="https://leetcode.com/u/Kavya_Kurmala">LeetCode</a></p></article>
+    </main>
+  </div>
+
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+
+</html>
